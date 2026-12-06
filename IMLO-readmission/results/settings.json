@@ -1,0 +1,31 @@
+{
+  "target_false_alarm_rate": 0.2,
+  "seed": 42,
+  "scikit_learn": "1.9.1",
+  "chosen_settings": {
+    "V1": {
+      "C": 100
+    },
+    "V2": {
+      "C": 10
+    },
+    "V3": {
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 15,
+      "max_iter": 200
+    }
+  },
+  "cutoffs": {
+    "V1": 0.1411860154643806,
+    "V2": 0.13640532685959278,
+    "V3": 0.14359571259753023,
+    "V2-group": {
+      "no_recorded_history": 0.11426065114674329,
+      "history": 0.1634153190316364
+    },
+    "V3-group": {
+      "no_recorded_history": 0.11077684894161507,
+      "history": 0.17525997782134298
+    }
+  }
+}
